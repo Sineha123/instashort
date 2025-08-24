@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instantshorts</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    
+    <style>
+        body {
+            background-color: white;
+            color: black;
+            font-family:sans-serif;
+        }
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 3rem;
+            color: #5a5959;
+        }
+        h1 span {
+            font-weight: bold;
+            color: black;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        @media (min-width: 751px) {
+            .grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        .card {
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            background-color: #f0f0f0;
+            padding: 1rem;
+        }
+        .card h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .card p {
+            color: #4a4a4a;
+        }
+
+        /* slider */
+        body {
+            background-color: white;
+            color: black;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 88%;
+            margin: 0 auto;
+            padding: 20px;
+            
+        }
+        .text-center {
+            text-align: center;
+        }
+        .text-gray-400 {
+            color: gray;
+        }
+        .slider {
+            display: flex;
+            overflow: hidden;
+            position: relative;
+        }
+        .slider-track {
+            display: flex;
+            animation: scroll 60s linear infinite;
+        }
+        .slider-item {
+            flex: 0 0 auto;
+            width: 150px;
+            text-align: center;
+            margin: 0 10px;
+        }
+        .slider-item img {
+            border-radius: 50%;
+            width: 100px;
+            height: 100px;
+            margin-bottom: 10px;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        @keyframes scroll-brands {
+            0% { transform: translateX(-50%); } /* Start from the right */
+            100% { transform: translateX(0); } /* Move to the left */
+        }
+
+        #brands-track {
+            animation: scroll-brands 60s linear infinite; /* Slower speed for brands */
+        }
+        @media (max-width: 768px) {
+            .slider-item {
+                width: 100px;
+            }
+            .slider-item img {
+                width: 70px;
+                height: 70px;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- navbar -->
+    <nav>
+        <button class="toggle-btn" id="toggleBtn">&#9776;</button>
+        <a href="#" class="logo">Instant<span style="color: rgb(4, 4, 104);">Shorts</span>  </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Features</a></li> 
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Socials</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <a href="#" class="login">Login</a>
+            <a href="#" class="signup">Sign Up</a>
+        </div>
+    </nav>
+
+<!-- video -->
+<div class="container-video">
+    <video class="video-bg" autoplay loop muted>
+        <source src="video2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Post one clip every <br> day for free</h1>
+        <button>Get free clips every month</button>
+        <p>No credit card required.</p>
+    </div>
+</div>
+<!-- Other content of the page can go here -->
+<!-- scroll  -->
+<div class="container" style="margin-top: 50px;">
+    <h2 class="text-center text-lg mb-8 " style="margin-bottom: 70px;">Used by 10M+ creators and businesses</h2>
+    <div class="slider">
+        <div class="slider-track" id="creators-track">
+            <!-- Creator Profiles -->
+            <div class="slider-item">
+                <img alt="Profile picture of Grant Cardone" src="https://storage.googleapis.com/a1aa/image/7RcpndnCKtZFG9pWLM9AMXklkPpA4xUDC1JaemwFGoovfWDUA.jpg"/>
+                <p>Grant Cardone</p>
+                <p class="text-gray-400">4.7M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Scott Galloway" src="https://storage.googleapis.com/a1aa/image/77guS8BtbxJTBhWRkb0KfIlGE7obxk3ulYCA9YkeB2zPftGoA.jpg"/>
+                <p>Scott Galloway</p>
+                <p class="text-gray-400">192K</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of What If" src="https://storage.googleapis.com/a1aa/image/fEAzmt95DvQIIK7sBfd0XzwepdrQteGuljmN0Y1PZOt08bNQB.jpg"/>
+                <p>What If</p>
+                <p class="text-gray-400">7.9M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Jenny Hoyos" src="https://storage.googleapis.com/a1aa/image/HypPz2Ep1uqiCRWIHQjhiWPTKVy0614lNZzDj5E22fNsfWDUA.jpg"/>
+                <p>Jenny Hoyos</p>
+                <p class="text-gray-400">4M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Linguamarina" src="https://storage.googleapis.com/a1aa/image/H1UdjAd6xCJfX6UuJvQV60VPe38YFfvuQeCQUOxVHB5W8bNQB.jpg"/>
+                <p>Linguamarina</p>
+                <p class="text-gray-400">8.52M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of TwoSetViolin" src="https://storage.googleapis.com/a1aa/image/NwOGf7m6pM1rV6zu1eMSr7sHhRfYBfYzlo2k3sf82x0P83agC.jpg"/>
+                <p>TwoSetViolin</p>
+                <p class="text-gray-400">4.3M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Jon Youshaei" src="https://storage.googleapis.com/a1aa/image/mIvk3cI9hPJxGxmOI81KUQy7TqMXE27k3JBGPescijDqfWDUA.jpg"/>
+                <p>Jon Youshaei</p>
+                <p class="text-gray-400">435K</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Armchair Historian" src="https://storage.googleapis.com/a1aa/image/khuhbczLfxwiHiqkw5BcoYKdsBjRRMse5BPlFarPhORdftGoA.jpg"/>
+                <p>Armchair Historian</p>
+                <p class="text-gray-400">2.2M</p>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="slider-item">
+                <img alt="Profile picture of Grant Cardone" src="https://storage.googleapis.com/a1aa/image/7RcpndnCKtZFG9pWLM9AMXklkPpA4xUDC1JaemwFGoovfWDUA.jpg"/>
+                <p>Grant Cardone</p>
+                <p class="text-gray-400">4.7M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Scott Galloway" src="https://storage.googleapis.com/a1aa/image/77guS8BtbxJTBhWRkb0KfIlGE7obxk3ulYCA9YkeB2zPftGoA.jpg"/>
+                <p>Scott Galloway</p>
+                <p class="text-gray-400">192K</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of What If" src="https://storage.googleapis.com/a1aa/image/fEAzmt95DvQIIK7sBfd0XzwepdrQteGuljmN0Y1PZOt08bNQB.jpg"/>
+                <p>What If</p>
+                <p class="text-gray-400">7.9M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Jenny Hoyos" src="https://storage.googleapis.com/a1aa/image/HypPz2Ep1uqiCRWIHQjhiWPTKVy0614lNZzDj5E22fNsfWDUA.jpg"/>
+                <p>Jenny Hoyos</p>
+                <p class="text-gray-400">4M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Linguamarina" src="https://storage.googleapis.com/a1aa/image/H1UdjAd6xCJfX6UuJvQV60VPe38YFfvuQeCQUOxVHB5W8bNQB.jpg"/>
+                <p>Linguamarina</p>
+                <p class="text-gray-400">8.52M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of TwoSetViolin" src="https://storage.googleapis.com/a1aa/image/NwOGf7m6pM1rV6zu1eMSr7sHhRfYBfYzlo2k3sf82x0P83agC.jpg"/>
+                <p>TwoSetViolin</p>
+                <p class="text-gray-400">4.3M</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Jon Youshaei" src="https://storage.googleapis.com/a1aa/image/mIvk3cI9hPJxGxmOI81KUQy7TqMXE27k3JBGPescijDqfWDUA.jpg"/>
+                <p>Jon Youshaei</p>
+                <p class="text-gray-400">435K</p>
+            </div>
+            <div class="slider-item">
+                <img alt="Profile picture of Armchair Historian" src="https://storage.googleapis.com/a1aa/image/khuhbczLfxwiHiqkw5BcoYKdsBjRRMse5BPlFarPhORdftGoA.jpg"/>
+                <p>Armchair Historian</p>
+                <p class="text-gray-400">2.2M</p>
+            </div>
+        </div>
+    </div>
+    <div class="slider " style="margin-top: 3%;">
+        <div class="slider-track" id="brands-track">
+            <!-- Brand Logos -->
+            <div class="slider-item">
+                <img alt="Logo of Audacy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTontuxWTx2ACslQrrVzu_6MOnYrkqx6Qa9aBOcSRgEFNMszUnXKesmDex-VBkZf0aKy3A&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Univision" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5YmhHz1GmBTSIBzOD_idJSZMx0lVQ7Ge6R2aypX6_dbosfd_LHQiS4CUj3xLSG-GvUxE&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Chili Piper" src="https://static.vecteezy.com/system/resources/thumbnails/008/214/517/small_2x/abstract-geometric-logo-or-infinity-line-logo-for-your-company-free-vector.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Memphis Grizzlies" src="https://www.creativefabrica.com/wp-content/uploads/2021/07/28/TD-Letter-Logo-Vector-Design-Graphics-15221548-1-580x387.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Zoominfo" src="https://storage.googleapis.com/a1aa/image/SucK42niISZKP5r8fZtY6BRLMf9mqwPdfATwifOMtRDr8bNQB.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Telefónica" src="https://storage.googleapis.com/a1aa/image/jeGleENdfGPvEIHyhISn6XwBo1sVwfbL2fZVHKxOQiEg73agC.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of NVIDIA" src="https://storage.googleapis.com/a1aa/image/ljqYqipLfWUsXyhCADDdZmeerfeLmrUxwTqkKFXJx23y63agC.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of GitHub" src="https://storage.googleapis.com/a1aa/image/nUeUKE8IICxpKym7hCUWyOjG0t7f3bQfrPEg2JMutAZXebNQB.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Google" src="https://t3.ftcdn.net/jpg/03/77/47/56/360_F_377475652_vS8gl342wFCthe2NWFSRSrXvyJThYUEK.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Microsoft" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQTmh9GGqdKDXOTaYWUZX5vXxWfS9KnOEvOYXtacSl9rlQeQcpfW1dzjGEdTYm-T4tOIY&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Apple" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5c8a-sm74pLY6aedF4tpUDFsyqCVb3hLROKaaYDgdX6vuPqNYVrMRXf08Nz8e-UlYBCM&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Amazon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3JKgiFornOfMxg9UrSUp1LldTdWcFxr-tpVG29LMw89-tHUBYDr56eY_tYOiHziTUpL4&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Facebook" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTontuxWTx2ACslQrrVzu_6MOnYrkqx6Qa9aBOcSRgEFNMszUnXKesmDex-VBkZf0aKy3A&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Twitter" src="https://www.creativefabrica.com/wp-content/uploads/2022/02/04/Letter-DE-Circuit-Line-Logo-Design-Graphics-24665997-1-1-580x387.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of LinkedIn" src="https://www.creativefabrica.com/wp-content/uploads/2022/09/08/N-Letter-Technology-logo-design-Graphics-38039752-1-1-580x395.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Netflix" src="https://www.creativefabrica.com/wp-content/uploads/2021/07/28/TD-Letter-Logo-Vector-Design-Graphics-15221548-1-580x387.jpg"/>
+            </div>
+            <!-- Duplicate for seamless loop -->
+
+            <div class="slider-item">
+                <img alt="Logo of Audacy" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTontuxWTx2ACslQrrVzu_6MOnYrkqx6Qa9aBOcSRgEFNMszUnXKesmDex-VBkZf0aKy3A&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Univision" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5YmhHz1GmBTSIBzOD_idJSZMx0lVQ7Ge6R2aypX6_dbosfd_LHQiS4CUj3xLSG-GvUxE&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Chili Piper" src="https://static.vecteezy.com/system/resources/thumbnails/008/214/517/small_2x/abstract-geometric-logo-or-infinity-line-logo-for-your-company-free-vector.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Memphis Grizzlies" src="https://www.creativefabrica.com/wp-content/uploads/2021/07/28/TD-Letter-Logo-Vector-Design-Graphics-15221548-1-580x387.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Zoominfo" src="https://storage.googleapis.com/a1aa/image/SucK42niISZKP5r8fZtY6BRLMf9mqwPdfATwifOMtRDr8bNQB.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Telefónica" src="https://storage.googleapis.com/a1aa/image/jeGleENdfGPvEIHyhISn6XwBo1sVwfbL2fZVHKxOQiEg73agC.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of NVIDIA" src="https://storage.googleapis.com/a1aa/image/ljqYqipLfWUsXyhCADDdZmeerfeLmrUxwTqkKFXJx23y63agC.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of GitHub" src="https://storage.googleapis.com/a1aa/image/nUeUKE8IICxpKym7hCUWyOjG0t7f3bQfrPEg2JMutAZXebNQB.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Google" src="https://t3.ftcdn.net/jpg/03/77/47/56/360_F_377475652_vS8gl342wFCthe2NWFSRSrXvyJThYUEK.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Microsoft" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQTmh9GGqdKDXOTaYWUZX5vXxWfS9KnOEvOYXtacSl9rlQeQcpfW1dzjGEdTYm-T4tOIY&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Apple" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5c8a-sm74pLY6aedF4tpUDFsyqCVb3hLROKaaYDgdX6vuPqNYVrMRXf08Nz8e-UlYBCM&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Amazon" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3JKgiFornOfMxg9UrSUp1LldTdWcFxr-tpVG29LMw89-tHUBYDr56eY_tYOiHziTUpL4&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Facebook" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTontuxWTx2ACslQrrVzu_6MOnYrkqx6Qa9aBOcSRgEFNMszUnXKesmDex-VBkZf0aKy3A&usqp=CAU"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Twitter" src="https://www.creativefabrica.com/wp-content/uploads/2022/02/04/Letter-DE-Circuit-Line-Logo-Design-Graphics-24665997-1-1-580x387.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of LinkedIn" src="https://www.creativefabrica.com/wp-content/uploads/2022/09/08/N-Letter-Technology-logo-design-Graphics-38039752-1-1-580x395.jpg"/>
+            </div>
+            <div class="slider-item">
+                <img alt="Logo of Netflix" src="https://www.creativefabrica.com/wp-content/uploads/2021/07/28/TD-Letter-Logo-Vector-Design-Graphics-15221548-1-580x387.jpg"/>
+            </div>
+       
+        </div>
+    </div>
+</div>
+
+<!-- scroll end  -->
+<!-- cards start  -->
+<div class="container">
+    <h1 >Create social-ready clips <span>instantly</span></h1>
+    <div class="grid">
+        <!-- AI Curation -->
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/673c8f019d39b74a13ea039a_AI%20curation.avif" alt="Video frames showing AI curation with highlights and hooks">
+            <h2>AI curation</h2>
+            <p>Our AI identifies the most compelling hooks, extracts highlights from different parts of your video, and rearranges them into cohesive viral short videos.</p>
+        </div>
+        <!-- Animated Captions -->
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/673c8f01a1f3a13dfb84e575_Animated%20captions.avif" alt="Mobile screen showing animated captions options">
+            <h2>Animated captions</h2>
+            <p>Automatically add animated captions with 97%+ accuracy and various templates to choose from.</p>
+        </div>
+        <!-- AI Reframe -->
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/673c8f0122e326e0641168e6_AI%20reframe.avif" alt="Video frames showing AI reframe with face detection">
+            <h2>AI reframe</h2>
+            <p>Our AI adjusts clips for various aspect ratios, detecting speakers, and moving objects for optimal viral presentation.</p>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <h1 >Customize with <span>AI B‑Roll, overlays, fonts & more</span></h1>
+    <div class="grid">
+        <!-- AI Curation -->
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/673c8f0225ad02df2fcb6823_AI%20B-Roll.avif" alt="Video frames showing AI curation with highlights and hooks">
+            <h2>AI B-Roll</h2>
+            <p>Our AI seamlessly incorporates contextually relevant B-Roll into your video. Choose between royalty-free stock footage or AI-generated visuals for abstract concepts.</p>
+        </div>
+        <!-- Animated Captions -->
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/673c8f01fc385c62c967e1d4_Brand%20templates.avif" alt="Mobile screen showing animated captions options">
+            <h2>Brand templates</h2>
+            <p>Create various brand templates with customized font style, color, logo, intro&outro and more.</p>
+        </div>
+        <!-- AI Reframe -->
+        <div class="card">
+            <img src="https://cdn.prod.website-files.com/6388604483b03a9ecb34d695/673c8f01e3aef43f7fba0799_Editing.avif"alt ="Video frames showing AI reframe with face detection"> 
+            <h2>Editing</h2>
+            <p>Intuitive editor with text-based and timeline-based editing capabilities and more powerful features.</p>
+        </div>
+    </div>
+</div>
+
+<!-- cards end  -->
+
+
+ <!-- part  -->
+
+    <!-- dropdown  -->
+
+    <div class="containerr">
+        <div class="heading">
+            <h1>Got questions?</h1>
+        </div>
+        <div class="faq-section">
+            <div class="faq-item">
+                <h1>How does InstantShorts work? <i class="fas fa-chevron-down"></i></h1>
+                <p>InstantShorts uses advanced algorithms to automatically generate short video clips from longer videos, making it easy to share highlights on social media.</p>
+            </div>
+            <div class="faq-item">
+                <h1>What types of videos can I upload? <i class="fas fa-chevron-down"></i></h1>
+                <p>You can upload any type of video, including MP4, AVI, MOV, and more. InstantShorts supports a wide range of video formats.</p>
+            </div>
+            <div class="faq-item">
+                <h1>Which languages are supported? <i class="fas fa-chevron-down"></i></h1>
+                <p>We support English, German, Spanish, French, Portuguese, Italian, Dutch, Russian, Polish, Indonesian, Ukrainian, Swedish, Turkish, Norwegian, Croatian, Romanian, Slovak, Greek, Danish, Finnish and more to come.</p>
+            </div>
+            <div class="faq-item">
+                <h1>Can I add captions? <i class="fas fa-chevron-down"></i></h1>
+                <p>Yes, you can add captions to your videos. InstantShorts provides an easy-to-use captioning tool to help you add text to your clips.</p>
+            </div>
+            <div class="faq-item">
+                <h1>Is there a limit to the video length? <i class="fas fa-chevron-down"></i></h1>
+                <p>There is no limit to the length of the videos you can upload. However, the generated short clips will be limited to a maximum of 60 seconds.</p>
+            </div>
+            <div class="faq-item">
+                <h1>How do I share my videos? <i class="fas fa-chevron-down"></i></h1>
+                <p>Once your video clips are generated, you can easily share them on social media platforms like Facebook, Instagram, Twitter, and more directly from InstantShorts.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer  -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Careers <span style="background-color: #e9ecef; color: #000000; padding: 2px 5px; border-radius: 3px; font-size: 12px;">We're hiring!</span></a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#">Tools</a></li>
+                        <li><a href="#">Product changelog</a></li>
+                        <li><a href="#">Feature Request</a></li>
+                        <li><a href="#">instantshorts Captions <span style="background-color: #e9ecef; color: #000000; padding: 2px 5px; border-radius: 3px; font-size: 12px;">Free</span></a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Customer stories</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Become an affiliate</a></li>
+                        <li><a href="#">Help center</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>Best Practices</h3>
+                    <ul>
+                        <li><a href="#">How to Turn Long Videos into Viral Shorts: The Ultimate Guide for 2024</a></li>
+                        <li><a href="#">Create Videos in Alex Hormozi Style: The Ultimate Guide</a></li>
+                    </ul>
+                </div>
+                <div class="column">
+                    <h3>Trust and Legal</h3>
+                    <ul>
+                        <li><a href="#">Terms and Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookies Preferences</a></li>
+                        <li><a href="#">Accessibility Statement</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="column copyright">
+                    &copy; 2024 InstaShorts by InstaShorts Inc. All rights reserved.
+                </div>
+                <div class="column social-icons">
+                    <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.twitter.com"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.vimeo.com"><i class="fab fa-vimeo"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer> 
+    
+    <!-- scripts  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        // navbar js 
+        const toggleBtn = document.getElementById('toggleBtn');
+        const navLinks = document.getElementById('navLinks');
+
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // dropdown js
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('active');
+            });
+        });
+        
+        // slider js
+             // Duplicate the content for seamless loop
+             const creatorsTrack = document.getElementById('creators-track');
+        const brandsTrack = document.getElementById('brands-track');
+        creatorsTrack.innerHTML += creatorsTrack.innerHTML;
+        brandsTrack.innerHTML += brandsTrack.innerHTML;
+    </script>
+</body>
+</html>
